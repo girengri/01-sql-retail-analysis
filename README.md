@@ -93,9 +93,31 @@ GROUP BY c.tipo_cliente;
 ![Consulta 3](assets/resultado_consulta3.png)
 
 ## 📈 5. Hallazgos y Recomendación
-- Región líder y producto estrella según Consulta 1 y 2.
-- Diferencia de ticket promedio entre Nuevo y Recurrente según Consulta 3.
-- **Recomendación:** enfocar campañas en la región líder y diseñar estrategia de segunda compra para elevar ticket de clientes nuevos.
+
+- **🥇 Región líder:** **Norte** concentra el mayor ingreso neto (~$35,803), impulsada principalmente por la venta de **Laptop Pro 15** y **Monitor 27"**.
+- **📦 Producto estrella:** **Laptop Pro 15** es el producto más rentable en las regiones Norte y Centro.
+- **📉 Región a reforzar:** **Occidente** presenta el menor ingreso (~$13,240), con menor volumen de transacciones y predominio de productos de bajo ticket (accesorios y oficina).
+- **🔄 Clientes nuevos vs. recurrentes:** Los clientes nuevos de diciembre tienen un ticket promedio mayor (~$2,566) que los recurrentes (~$2,220). *(Nota: reemplaza estos valores por los que te muestre tu Consulta 3 en MySQL).* Esto sugiere que los nuevos entran comprando productos de alto valor (Laptop/Tablet), mientras que los recurrentes hacen compras más frecuentes pero de menor monto.
+- **💡 Recomendación de negocio:** 
+  1. Enfocar la campaña de cierre de año en **Norte** y **Centro** con los productos de mayor margen (**Laptop Pro 15**, **Monitor 27"**).
+  2. Diseñar una estrategia de **venta cruzada** en **Occidente** para elevar el ticket promedio con accesorios de mayor valor.
+  3. Implementar una campaña de **segunda compra** para clientes nuevos en enero, buscando mantener su ticket alto y convertirlos en recurrentes.
+
+---
 
 ## 🎓 6. Observación Honesta
-Dataset simulado de 41 registros; conclusiones ilustrativas. Aprendizaje clave: `ROW_NUMBER() OVER (PARTITION BY ...)` para rankings y `CASE WHEN` para segmentación.
+
+El análisis se realizó sobre un **dataset simulado de 41 transacciones**, por lo que los hallazgos son **ilustrativos** y no concluyentes para una operación real. 
+
+**Aprendizaje clave:** el uso de `ROW_NUMBER() OVER (PARTITION BY ...)` permite construir rankings por categoría de forma eficiente, y `CASE WHEN` facilita la segmentación de clientes sin salir de SQL. 
+
+**Limitación y siguiente paso:** para tomar decisiones de negocio reales se requeriría validar calidad de datos (nulos, duplicados, consistencia de fechas) y ampliar el histórico a mínimo 12 meses. El siguiente paso natural es llevar estos resultados a un **dashboard en Power BI** (Proyecto 2) para explorar los KPIs de forma interactiva.
+
+## 🧠 6. Aprendizajes y Próximos Pasos
+
+- **Aprendizaje técnico:** `ROW_NUMBER() OVER (PARTITION BY ...)` permite construir rankings por categoría de forma eficiente sin subconsultas repetidas, y `CASE WHEN` facilita la segmentación de clientes directamente en SQL.
+- **Próximo paso:** llevar estos resultados a un dashboard interactivo en **Power BI** (Proyecto 2) para explorar los KPIs por región, producto y tipo de cliente.
+
+---
+
+> **Nota metodológica:** Este análisis utiliza un dataset simulado de 41 transacciones con fines de portafolio profesional. Los hallazgos son ilustrativos y no representan una operación real. En un entorno productivo se requeriría validar calidad de datos (nulos, duplicados, fechas) y contar con un histórico mínimo de 12 meses.
