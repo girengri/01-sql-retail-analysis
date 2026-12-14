@@ -94,12 +94,12 @@ GROUP BY c.tipo_cliente;
 
 ## 📈 5. Hallazgos y Recomendación
 
-- **🥇 Región líder:** **Norte** concentra el mayor ingreso neto (~$35,803), impulsada principalmente por la venta de **Laptop Pro 15** y **Monitor 27"**.
+- **🥇 Región líder:** **Norte** concentra el mayor ingreso neto (~$35,803), impulsada principalmente por la venta de **Laptop Pro 15** y **Tablet 10"**.
 - **📦 Producto estrella:** **Laptop Pro 15** es el producto más rentable en las regiones Norte y Centro.
 - **📉 Región a reforzar:** **Occidente** presenta el menor ingreso (~$13,240), con menor volumen de transacciones y predominio de productos de bajo ticket (accesorios y oficina).
-- **🔄 Clientes nuevos vs. recurrentes:** Los clientes nuevos de diciembre tienen un ticket promedio mayor (~$2,566) que los recurrentes (~$2,220). *(Nota: reemplaza estos valores por los que te muestre tu Consulta 3 en MySQL).* Esto sugiere que los nuevos entran comprando productos de alto valor (Laptop/Tablet), mientras que los recurrentes hacen compras más frecuentes pero de menor monto.
+- **🔄 Clientes nuevos vs. recurrentes:** Los clientes nuevos de diciembre tienen un ticket promedio mayor (~$2,566) que los recurrentes (~$2,137).Esto sugiere que los nuevos entran comprando productos de alto valor (Laptop/Tablet), mientras que los recurrentes hacen compras más frecuentes pero de menor monto.
 - **💡 Recomendación de negocio:** 
-  1. Enfocar la campaña de cierre de año en **Norte** y **Centro** con los productos de mayor margen (**Laptop Pro 15**, **Monitor 27"**).
+  1. Enfocar la campaña de cierre de año en **Norte** y **Centro** con los productos de mayor margen (**Laptop Pro 15**, **Tablet 10"**).
   2. Diseñar una estrategia de **venta cruzada** en **Occidente** para elevar el ticket promedio con accesorios de mayor valor.
   3. Implementar una campaña de **segunda compra** para clientes nuevos en enero, buscando mantener su ticket alto y convertirlos en recurrentes.
 
