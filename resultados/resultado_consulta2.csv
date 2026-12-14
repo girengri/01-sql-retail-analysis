@@ -1,0 +1,21 @@
+region_name,product_name,revenue
+Centro,"Laptop Pro 15",16800.00
+Centro,"Tablet 10"",4635.00
+Centro,"Monitor 27"",2992.50
+Centro,"Escritorio Ajustable",2750.00
+Centro,"Teclado Mecánico",1368.00
+Norte,"Laptop Pro 15",18060.00
+Norte,"Tablet 10"",4050.00
+Norte,"Silla Ergonómica",3200.00
+Norte,"Monitor 27"",3150.00
+Norte,"Impresora Láser",2350.00
+Occidente,"Laptop Pro 15",2400.00
+Occidente,"Disco SSD 1TB",2160.00
+Occidente,"Monitor 27"",1995.00
+Occidente,"Silla Ergonómica",1600.00
+Occidente,"Auriculares BT",1282.50
+Sur,"Lámpara LED",2905.00
+Sur,"Escritorio Ajustable",2750.00
+Sur,"Monitor 27"",2520.00
+Sur,"Silla Ergonómica",2160.00
+Sur,"Auriculares BT",1620.00
